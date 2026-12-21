@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I am an experienced Frontend Engineer working on great products and solving real world problems.</p>
+<p align="left">Experienced Frontend Engineer working on great products and solving real world problems.</p>
 
 ###
 
